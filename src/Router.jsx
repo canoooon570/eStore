@@ -2,7 +2,7 @@ import {BrowserRouter, Route, Routes} from 'react-router-dom'
 import Home from './Home'
 import About from './components/About'
 import Category from './components/Category'
-import Music from './components/Music'
+// import Music from './components/Music'
 let Router = ()=>{
     return(
         <BrowserRouter>
@@ -19,10 +19,10 @@ let Router = ()=>{
                    path='/category'
                    element={<Category/>}
                />
-               <Route
+               {/* <Route
                    path='/music'
                    element={<Music/>}
-               />
+               /> */}
            </Routes>
         </BrowserRouter>
     )
